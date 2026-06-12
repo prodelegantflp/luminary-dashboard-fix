@@ -1,0 +1,19 @@
+{
+  "name": "luminary-dashboard-fix",
+  "version": "1.0.0",
+  "description": "Chapter 1 internship deliverable — dev environment setup + first UI fix for the Luminary Labs dashboard",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
